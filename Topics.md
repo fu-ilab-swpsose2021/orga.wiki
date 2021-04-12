@@ -21,6 +21,7 @@ Proposed by one of your fellow students.
 
 **Interested**
 * Sebastian Salokat
+* Elmar Frerichs
 * ...
 
 ## IoT Data acquisition framework
