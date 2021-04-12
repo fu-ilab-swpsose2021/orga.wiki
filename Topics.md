@@ -18,9 +18,13 @@ Details see https://www.bosch-sensortec.com/about-us/events/iot-innovation-chall
 
 ## Fitness Tracker
 Proposed by one of your fellow students.
+https://www.eattraincode.de/
 
 **Interested**
 * Sebastian Salokat
+* Magdalena Bertram
+* Yasemin Mutlugil
+* Elmar Frerichs 
 * ...
 
 ## IoT Data acquisition framework
