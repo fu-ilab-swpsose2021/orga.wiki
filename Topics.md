@@ -32,7 +32,7 @@ Extension for RIOT, maybe combine with Corona Warn App Scanner.
 
 
 ## Eduroam for the IoT: IoTRoam
-Unterstuetung fuer RIOT (https://www.riot-os.org). 
+Support for RIOT (https://www.riot-os.org). 
 Details see https://hal.archives-ouvertes.fr/hal-03100628/document
 
 
