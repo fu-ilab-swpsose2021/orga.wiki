@@ -37,6 +37,7 @@ Extension for RIOT, maybe combine with Corona Warn App Scanner.
 * A back-end solution (InfluxDB, MQTT ??)
 
 **Interested**
+* Mihai Renea
 * ...
 
 
