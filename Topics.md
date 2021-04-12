@@ -18,18 +18,19 @@ Details see https://www.bosch-sensortec.com/about-us/events/iot-innovation-chall
 
 ## Fitness Tracker
 Proposed by one of your fellow students.
-https://www.eattraincode.de/
 
 **Interested**
 * Sebastian Salokat
-* Magdalena Bertram
-* Yasemin Mutlugil
-* Elmar Frerichs 
 * ...
 
 ## IoT Data acquisition framework
 Proposed by one of your fellow students, https://github.com/derMihai/Karana-V2
 Extension for RIOT, maybe combine with Corona Warn App Scanner.
+
+**TODOs:**
+* This is a bare-metal implementation, so a port for RIOT is needed. AFAIK, RIOT supports this microcontroller (but we can also use something different), has drivers for the SIM800L module (again, the hardware choice is flexible) and features a network stack + protocols (e.g. MQTT).
+* Integrating the Corona App Scanner: Interfacing with a bluetooth module (more research needed)
+* A back-end solution (InfluxDB, MQTT ??)
 
 **Interested**
 * ...
