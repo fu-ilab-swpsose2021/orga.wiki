@@ -39,6 +39,7 @@ Extension for RIOT, maybe combine with Corona Warn App Scanner.
 **Interested**
 * Mihai Renea
 * René Pascal Becker
+* Onur Demir
 * ...
 
 
