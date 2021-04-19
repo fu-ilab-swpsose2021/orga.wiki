@@ -59,4 +59,6 @@ This project designs and implements a scanner that explores the deployment of th
 * Fabiano Abreu Ott
 * André Suranto
 * Lucas Zerrer
+* Karl Martin Krön
+* Mark Kollar
 * ...
