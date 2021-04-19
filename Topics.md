@@ -56,4 +56,5 @@ This project designs and implements a scanner that explores the deployment of th
 
 **Interested**
 * René Pascal Becker
+* Fabiano Abreu Ott
 * ...
