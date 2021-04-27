@@ -55,9 +55,9 @@ Details see https://hal.archives-ouvertes.fr/hal-03100628/document
 This project designs and implements a scanner that explores the deployment of the Corona Warn-App based on a privacy-friendly IoT device. Part of this project is a scanner running RIOT and a web server that collects and presents the results of one or multiple scanners. The results should show how many Warn-Apps have been measured with respect to time and location. You may also want to measure approximative distances between the apps. In addition to a detailed presentation of results on a web page, you may also want to think about immediate visualization options of results to the user of the scanner. Furthermore, in case of multiple scanners in vicinity, the scanners should be able to exchange the measured data.
 
 **Interested**
-* Fabiano Abreu Ott
-* André Suranto
-* Lucas Zerrer
-* Karl Martin Krön
+* ~~Fabiano Abreu Ott~~
+* ~~André Suranto~~
+* ~~Lucas Zerrer~~
+* ~~Karl Martin Krön~~
 * Mark Kollar
 * ...
